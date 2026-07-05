@@ -1,0 +1,819 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+ul,
+li,
+ol {
+    list-style: none;
+}
+
+input::placeholder {
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    cursor: pointer;
+    outline: none;
+    font-family: "Josefin Sans", sans-serif;
+
+}
+
+button {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    cursor: pointer;
+    outline: none;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    margin-inline: auto;
+    padding: 0 40px;
+}
+
+/* HEADER STYLES */
+header {
+    background-color: #292E36;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 50px;
+    border-bottom: 1px solid #5C6168;
+}
+
+.header-logo {
+    width: 378px;
+    height: 188px;
+}
+
+.call-btn {
+    padding: 20px 57px;
+    color: #E1B168;
+    border: 2px solid #E1B168;
+    background-color: inherit;
+}
+
+.call-btn:hover {
+    color: #292E36;
+    background-color: #E1B168;
+    transition: 0.5s;
+}
+
+.reservation-btn {
+    padding: 20px 85px;
+    color: #292E36;
+    background-color: #E1B168;
+    border: none;
+}
+
+.reservation-btn:hover {
+    color: #E1B168;
+    background-color: #292E36;
+    border: 1px solid #E1B168;
+    transition: 0.5s;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////// */
+.header-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 20px;
+}
+
+/* ///////////////////////////////////////////// */
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.menu a {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.menu a:hover {
+    color: #E1B168;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* //////////////////////////// */
+.media {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.media a {
+    width: 24px;
+    height: 24px;
+}
+
+.language {
+    margin-left: 290px;
+}
+
+.language-button {
+    background-color: inherit;
+    border: none;
+    color: #FFFFFF;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.language-button:hover {
+    color: #E1B168;
+}
+
+.hidden {
+    display: none;
+}
+
+#langMenu {
+    position: absolute;
+    margin-top: 10px;
+    background: inherit;
+    color: #E1B168;
+    width: 120px;
+    padding: 0;
+    border: 1px solid #E1B168;
+}
+
+#langMenu li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#langMenu li:hover {
+    background: #f5f5f5;
+    color: #292E36;
+
+}
+
+/* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+.section1 {
+    background-color: #292E36;
+}
+
+.introduction-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.introduction-section img {
+    width: 570px;
+    height: 740px;
+}
+
+.intro-div h1 {
+    font-weight: 400;
+    font-size: 100px;
+    line-height: 110px;
+    max-width: 550px;
+    color: #FFFFFF;
+    font-family: 'Cormorant Infant';
+}
+
+.intro-div p {
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+    max-width: 700px;
+    margin-block: 35px;
+}
+
+.intro-div button {
+    padding: 20px 57px;
+    border: 2px solid #E1B168;
+    color: #E1B168;
+    background-color: inherit;
+}
+
+.intro-div button:hover {
+    color: #292E36;
+    background-color: #E1B168;
+    transition: 0.5s;
+}
+
+/* //////////////////INTRODUCTION SECTION STYLES END////////////////////// */
+
+/* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+.section2 {
+    background-color: #FFF8F5;
+}
+
+.location-section {
+    padding-block: 100px 60px;
+    display: flex;
+    gap: 70px;
+    align-items: center;
+}
+
+.location {
+    display: flex;
+    gap: 20px;
+}
+
+.location h3 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 39px;
+    color: #292E36;
+    font-family: 'Cormorant Infant';
+}
+
+.location p {
+    color: #555555;
+}
+
+/* ////////////////////////LOCATION SECTION STYLES END///////////////////////// */
+
+/* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+.section3 {
+    background-color: #FFF8F5;
+}
+
+.story-section {
+    display: flex;
+    gap: 45px;
+    padding-block: 84px 125px;
+}
+
+h2 {
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 56px;
+    color: #292E36;
+    font-family: 'Cormorant Infant';
+}
+
+.stories p {
+    color: #555555;
+    max-width: 480px;
+}
+
+.story-div {
+    display: flex;
+    gap: 50px;
+    margin-block: 20px;
+}
+
+.story p {
+    color: #555555;
+    max-width: 240px;
+}
+
+.josefine-div p {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+/* /////////////////////////////STORY SECTION END/////////////////////////////// */
+
+/* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+.menu-section {
+    margin-block: 70px;
+    display: flex;
+    gap: 30px;
+}
+
+.second-menu-div {
+    width: 800px;
+}
+
+.menu-span {
+    letter-spacing: 3px;
+    padding-block: 5px;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+}
+
+.menu-p {
+    max-width: 470px;
+    color: #555555;
+    margin-bottom: 45px;
+}
+
+.seeAllDishes {
+    position: relative;
+    top: 50px;
+}
+
+.menu-cards h3 {
+    font-weight: 400px;
+    font-size: 30px;
+    line-height: 42px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+}
+
+.menu-cards p {
+    color: #555555;
+    max-width: 380px;
+}
+
+.menu-cards {
+    display: flex;
+    margin-block: 50px;
+    justify-content: space-between;
+
+}
+
+.food-types {
+    margin-top: 35px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+}
+
+.card div {
+    margin-left: 20px;
+}
+
+/* /////////////////////////////MENU SECTION STYLES END/////////////////////// */
+
+/* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+.section5 {
+    background-color: #292E36;
+}
+
+.testimonial {
+    padding-block: 70px;
+}
+
+.testimonial-span {
+    letter-spacing: 3px;
+    padding-block: 5px;
+    color: #FFFFFF;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+}
+
+.testimonial-title {
+    color: #FFFFFF;
+    margin-block: 12px;
+}
+
+.testimonial-p {
+    color: #FFFFFF;
+}
+
+.mySwiper {
+    margin-top: 80px;
+}
+
+.comment-card {
+    background: #3a4048;
+    border-radius: 10px;
+    padding: 20px 40px;
+}
+
+.commentor-data {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #797E89;
+}
+
+.commentor-name {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 42px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+}
+
+.commentor-city {
+    color: #E1B168;
+}
+
+.commentor-comment {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 38px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+    margin-top: 30px;
+}
+
+/* ///////////////////TESTIMONIAL SECTION STYLES END//////////////////////// */
+
+/* ////////////////////BACKGROUND IMG SECTION START///////////////////////// */
+.section6 {
+    width: 100%;
+    height: 600px;
+    margin-inline: auto;
+    background-image: url(./images/background-image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* ////////////////////BACKGROUND IMG SECTION END///////////////////////// */
+
+/* ////////////////////OFFERS SECTION STYLES START//////////////////////// */
+.section7 {
+    align-items: center;
+    text-align: center;
+    margin-block: 70px;
+}
+
+.offers-p {
+    color: #555555;
+    max-width: 1000px;
+    margin-inline: auto;
+    margin-bottom: 40px;
+}
+
+.offers-section-boxes {
+    display: flex;
+    gap: 30px;
+}
+
+.offers-section-boxes1 {
+    width: 665px;
+    height: 400px;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 60px 30px 40px 35px;
+    background-color: rgb(166, 191, 238);
+}
+
+.offers-section-boxes1 img,
+.offers-section-boxes2 img {
+    width: 307px;
+    height: 232px;
+}
+
+.offers-section-boxes2 {
+    width: 665px;
+    height: 400px;
+    padding: 60px 30px 40px 40px;
+    background-color: rgb(232, 229, 229);
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.discount img {
+    width: 167px;
+    height: 104px;
+    margin-bottom: 40px;
+}
+
+.discount span {
+    padding-block: 4px;
+    margin-left: -190px;
+    letter-spacing: 4.5px;
+    font-family: "Josefin Sans", sans-serif;
+    border-top: 2px solid #292E36;
+    border-bottom: 2px solid #292E36;
+}
+
+.discount h2 {
+    font-size: 32px;
+    line-height: 30px;
+    margin-block: 15px;
+}
+
+.discount p {
+    max-width: 245px;
+    color: #555555;
+}
+
+/* ////////////////////OFFERS SECTION STYLES END////////////////////////// */
+
+/* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+.section8 {
+    align-items: center;
+    text-align: center;
+    margin-block: 80px;
+}
+
+.popular-dishes-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.food-data {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 10px;
+    border-bottom: 1px solid rgb(222, 221, 221);
+}
+
+.food-data h3 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 42px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+}
+
+.popular-dishes-card p {
+    color: #555555;
+    margin-top: 10px;
+    text-align: left;
+}
+
+/* ////////////////////POPULAR DISHES SECTION STYLES END//////////////// */
+/* ////////////////////SERVICES SECTION STYLES START//////////////////// */
+.section9 {
+    background-color: #292E36;
+    padding-block: 80px;
+}
+
+.services-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.services-section p {
+    color: #FFFFFF;
+    max-width: 418px;
+}
+
+.services-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.services-card {
+    width: 254px;
+    height: 235px;
+    border: 20px solid #323841;
+    padding-top: 45px;
+    text-align: center;
+}
+
+.services-card h5 {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 35px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+}
+
+/* ////////////////////SERVICES SECTION STYLES END//////////////////// */
+
+/* ////////////////////NEWS SECTION STYLES START//////////////////// */
+.section10 {
+    margin-block: 70px;
+}
+
+.section10-title {
+    align-items: center;
+    text-align: center;
+}
+
+.section10-title p {
+    max-width: 450px;
+}
+
+.section10-cards {
+    display: flex;
+    gap: 50px;
+}
+
+.box {
+    padding: 40px;
+    border: 1px solid #AAAAAA;
+    margin-top: -10px;
+}
+
+.box h4 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 39px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+    margin-block: 20px;
+}
+
+.section10-box {
+    display: flex;
+    gap: 30px;
+}
+
+.section10-box span {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 3px;
+    color: #292E36;
+    font-family: "Josefin Sans", sans-serif;
+    padding-block: 4px;
+    border-bottom: 1px solid #E1B168;
+    border-top: 1px solid #E1B168;
+}
+
+/* ////////////////////NEWS SECTION STYLES END//////////////////// */
+
+/* ////////////////////RESERVATION SECTION STYLES START////////////////////////// */
+.section11 {
+    width: 100%;
+    height: 850px;
+    background-image: url('./images/restaurant.png');
+    background-repeat: no-repeat;
+    margin-inline: auto;
+    background-size: cover;
+    background-position: center;
+}
+
+.section11-main-div {
+    background-color: #292E36F2;
+    opacity: 95%;
+    margin-inline: auto;
+    text-align: center;
+    padding: 140px;
+    position: relative;
+    top: 140px;
+    width: 920px;
+}
+
+input {
+    padding-block: 18px;
+    padding-left: 25px;
+    background-color: inherit;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+    outline: none;
+}
+
+.inputs {
+    width: 920px;
+    margin-left: 90px;
+}
+
+.first-line-inputs {
+    display: flex;
+    gap: 26px;
+    margin-bottom: 25px;
+}
+
+.first-line-inputs input {
+    width: 230px;
+}
+
+.second-line-inputs {
+    display: flex;
+    gap: 23px;
+}
+
+.second-line-inputs input {
+    width: 147px;
+}
+
+.section11-main-div button {
+    padding: 15px 50px;
+    background-color: #FFFFFF;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    color: #000000;
+    font-family: "Josefin Sans", sans-serif;
+    margin-top: 20px;
+}
+
+.section11-main-div button:hover {
+    color: #FFFFFF;
+    background-color: #292E36;
+    border: 1px solid #FFFFFF;
+}
+
+/* ////////////////////RESERVATION SECTION STYLES END////////////////////////// */
+
+/* ////////////////////FOOTER SECTION STYLES START////////////////////// */
+footer {
+    background-color: #292E36;
+    padding-block: 80px;
+
+}
+
+.footer-logo {
+    align-items: center;
+    text-align: center;
+    margin-inline: auto;
+}
+
+.footer-logo p {
+    color: #FFFFFF;
+    max-width: 700px;
+    margin-inline: auto;
+    margin-block: 20px 25px;
+    letter-spacing: 0.2px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-contact p {
+    margin-top: 33px;
+}
+
+.footer-contact a {
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 30px;
+    margin-top: 10px;
+    display: block;
+    font-family: "Josefin Sans", sans-serif;
+    color: #E1B168;
+}
+
+.footer-input input {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    width: 440px;
+    padding-block: 18px;
+    border: 1px solid #858585;
+    font-family: "Josefin Sans", sans-serif;
+
+}
+
+.footer-input button {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    padding: 18px 50px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-left: -10px;
+}
+
+.footer-input button:hover {
+    background-color: #292E36;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+.workingHours {
+    text-align: right;
+}
+
+ul {
+    margin-top: 33px;
+}
+
+li {
+    color: #FFFFFF;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 10px;
+}
+
+li span {
+    color: #E1B168;
+    font-family: "Josefin Sans", sans-serif;
+
+}
+
+footer nav {
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+/* ////////////////////FOOTER SECTION STYLES END////////////////////// */
