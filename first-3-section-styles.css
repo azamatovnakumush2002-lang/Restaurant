@@ -14,6 +14,7 @@ header {
 .header-logo img {
     width: 378px;
     height: 188px;
+    object-fit: contain;
 }
 
 .call-btn {
@@ -142,6 +143,7 @@ header {
 .introduction-section img {
     width: 570px;
     height: 740px;
+    object-fit: contain;
 }
 
 .intro-div h1 {

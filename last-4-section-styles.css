@@ -69,9 +69,6 @@
     object-fit: cover;
 }
 
-
-
-
 .box {
     padding: 40px;
     border: 1px solid #AAAAAA;
@@ -160,8 +157,6 @@ input {
     gap: 23px;
 }
 
-/* .second-line-inputs input {} */
-
 .section11-main-div button {
     padding: 15px 50px;
     background-color: #FFFFFF;
@@ -185,13 +180,16 @@ input {
 footer {
     background-color: #292E36;
     padding-block: 80px;
-
 }
 
 .footer-logo {
     align-items: center;
     text-align: center;
     margin-inline: auto;
+}
+
+.footer-logo img {
+    object-fit: contain;
 }
 
 .footer-logo p {
