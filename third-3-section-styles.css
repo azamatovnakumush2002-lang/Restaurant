@@ -1,0 +1,395 @@
+/* ////////////////////BACKGROUND IMG SECTION START///////////////////////// */
+.section6 {
+    width: 100%;
+    height: 600px;
+    margin-inline: auto;
+    background-image: url(./images/background-image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ////////////////////BACKGROUND IMG SECTION END///////////////////////// */
+
+/* ////////////////////OFFERS SECTION STYLES START//////////////////////// */
+.section7 {
+    align-items: center;
+    text-align: center;
+    margin-block: 70px;
+}
+
+.offers-p {
+    color: #555555;
+    max-width: 1000px;
+    margin-inline: auto;
+    margin-bottom: 40px;
+}
+
+.offers-section-boxes {
+    display: flex;
+    gap: 30px;
+}
+
+.offers-section-boxes1 {
+    width: 665px;
+    height: 400px;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 60px 30px 40px 35px;
+    background-color: rgb(166, 191, 238);
+}
+
+.offers-section-boxes1 img,
+.offers-section-boxes2 img {
+    width: 307px;
+    height: 232px;
+}
+
+.offers-section-boxes2 {
+    width: 665px;
+    height: 400px;
+    padding: 60px 30px 40px 40px;
+    background-color: rgb(232, 229, 229);
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.discount img {
+    width: 167px;
+    height: 104px;
+    margin-bottom: 40px;
+}
+
+.discount span {
+    padding-block: 4px;
+    margin-left: -190px;
+    letter-spacing: 4.5px;
+    font-family: "Josefin Sans", sans-serif;
+    border-top: 2px solid #292E36;
+    border-bottom: 2px solid #292E36;
+}
+
+.discount h2 {
+    font-size: 32px;
+    line-height: 30px;
+    margin-block: 15px;
+}
+
+.discount p {
+    max-width: 245px;
+    color: #555555;
+}
+
+/* ////////////////////OFFERS SECTION STYLES END////////////////////////// */
+
+/* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+.section8 {
+    align-items: center;
+    text-align: center;
+    margin-block: 80px;
+}
+
+.popular-dishes-cards {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    gap: 30px;
+}
+
+.popular-dishes-image-container {
+    width: 100%;
+    height: auto;
+}
+
+.popular-dishes-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.food-data {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 10px;
+    border-bottom: 1px solid rgb(222, 221, 221);
+}
+
+.food-data h3 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 42px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+}
+
+.popular-dishes-card p {
+    color: #555555;
+    margin-top: 10px;
+    text-align: left;
+}
+
+/* MEDIA FOR 1200PX */
+@media(max-width:1200px) {
+
+    /* ////////////////////BACKGROUND IMG SECTION START///////////////////////// */
+    .section6 {
+        height: 500px;
+    }
+
+    /* ////////////////////OFFERS SECTION STYLES START//////////////////////// */
+    .section7 {
+        margin-block: 40px;
+    }
+
+    .offers-p {
+        max-width: auto;
+        margin-bottom: 30px;
+    }
+
+    .offers-section-boxes {
+        gap: 0;
+        justify-content: space-between;
+    }
+
+    .offers-section-boxes1 {
+        width: 480px;
+        height: 260px;
+        display: flex;
+        gap: 20px;
+        padding: 20px 30px;
+        border-radius: 30px;
+    }
+
+    .offers-section-boxes2 {
+        width: 480px;
+        height: 260px;
+        padding: 20px 30px;
+        gap: 20px;
+        border-radius: 30px;
+    }
+
+    .offers-section-boxes1 img,
+    .offers-section-boxes2 img {
+        width: 200px;
+        height: 150px;
+    }
+
+    .discount img {
+        width: 100px;
+        height: 60px;
+        margin-bottom: 30px;
+    }
+
+    .discount span {
+        font-size: 12px;
+        padding-block: 3px;
+        margin-left: -100px;
+        letter-spacing: 0.5px;
+    }
+
+    .discount h2 {
+        font-size: 22px;
+        line-height: 24px;
+        margin-block: 5px;
+    }
+
+    .discount p {
+        font-size: 16px;
+        line-height: 20px;
+        max-width: 250px;
+    }
+
+    /* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+    .section8 {
+        margin-block: 40px;
+    }
+
+    .popular-dishes-cards {
+        gap: 20px;
+    }
+
+    .food-data {
+        padding-block: 5px;
+    }
+
+    .food-data h3 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .popular-dishes-card p {
+        font-size: 16px;
+        line-height: 20px;
+        margin-top: 0;
+    }
+}
+
+@media(max-width:992px) {
+    .section6 {
+        height: 400px;
+    }
+
+    /* ////////////////////OFFERS SECTION STYLES START//////////////////////// */
+    .section7 {
+        margin-block: 30px;
+    }
+
+    .offers-p {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .offers-section-boxes {
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+    .section8 {
+        margin-block: 30px;
+    }
+
+    .popular-dishes-cards {
+        gap: 15px;
+    }
+
+    .food-data h3 {
+        font-size: 18px;
+        line-height: 22px;
+    }
+}
+
+@media(max-width:768px) {
+    .section6 {
+        height: 300px;
+    }
+
+    /* ////////////////////OFFERS SECTION STYLES START//////////////////////// */
+    .section7 {
+        margin-block: 30px;
+    }
+
+    /* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+    .popular-dishes-cards {
+        grid-template-columns: 2fr 2fr;
+        gap: 20px;
+    }
+
+    .food-data {
+        padding-block: 5px;
+    }
+
+    .food-data h3 {
+        font-size: 20px;
+        line-height: 22px;
+    }
+
+    #btn {
+        margin-left: 50px;
+    }
+}
+
+@media(max-width:576px) {
+    .section6 {
+        height: 250px;
+    }
+
+    /* ////////////////////POPULAR DISHES SECTION STYLES START//////////////// */
+    .offers-p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .offers-section-boxes1 {
+        width: auto;
+        height: auto;
+        flex-direction: column;
+        gap: 5px;
+        padding: 20px;
+    }
+
+    .offers-section-boxes2 {
+        width: auto;
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        gap: 5px;
+    }
+
+    .offers-section-boxes1 img,
+    .offers-section-boxes2 img {
+        width: 180px;
+        height: 100px;
+    }
+
+    .discount img {
+        width: 80px;
+        height: 50px;
+        margin-bottom: 20px;
+    }
+
+    .discount span {
+        margin-left: -90px;
+    }
+
+    .discount p {
+        font-size: 16px;
+        line-height: 20px;
+        max-width: 290px;
+    }
+
+    .popular-dishes-cards {
+        grid-template-columns: 2fr;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    #btn {
+        margin-top: -20px;
+        margin-left: 120px;
+    }
+}
+
+@media(max-width:378px) {
+    .section6 {
+        height: 150px;
+    }
+
+    .offers-section-boxes1 {
+        padding: 10px;
+    }
+
+    .offers-section-boxes2 {
+        padding: 10px;
+    }
+
+    .offers-section-boxes1 img,
+    .offers-section-boxes2 img {
+        width: 150px;
+        height: 80px;
+    }
+
+    .discount img {
+        width: 80px;
+        height: 50px;
+        margin-bottom: 20px;
+    }
+
+    .discount p {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: 250px;
+    }
+
+    .popular-dishes-cards {
+        gap: 10px;
+    }
+
+    #btn {
+        top: 10px;
+        left: -120px;
+    }
+}

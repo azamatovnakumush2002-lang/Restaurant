@@ -1,0 +1,688 @@
+/* HEADER STYLES  */
+header {
+    background-color: #292E36;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 50px;
+    border-bottom: 1px solid #5C6168;
+}
+
+.header-logo img {
+    width: 378px;
+    height: 188px;
+}
+
+.call-btn {
+    padding: 20px 57px;
+    color: #E1B168;
+    border: 2px solid #E1B168;
+    background-color: inherit;
+}
+
+.call-btn:hover {
+    color: #292E36;
+    background-color: #E1B168;
+    transition: 0.5s;
+}
+
+.reservation-btn {
+    padding: 20px 85px;
+    color: #292E36;
+    background-color: #E1B168;
+    border: none;
+}
+
+.reservation-btn:hover {
+    color: #E1B168;
+    background-color: #292E36;
+    border: 1px solid #E1B168;
+    transition: 0.5s;
+}
+
+.header-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.menu a {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.menu a:hover {
+    color: #E1B168;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.media {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.media a {
+    width: 24px;
+    height: 24px;
+}
+
+.language-button {
+    background-color: inherit;
+    border: none;
+    color: #FFFFFF;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.language-button:hover {
+    color: #E1B168;
+}
+
+.hidden {
+    display: none;
+}
+
+#langMenu {
+    position: absolute;
+    margin-top: 10px;
+    width: 80px;
+    padding-block: 10px;
+    border: 1px solid #FFFFFF;
+    background: #292E36;
+    border-radius: 8px;
+    opacity: 90%;
+}
+
+#langMenu li {
+    padding: 5px;
+    cursor: pointer;
+    color: #FFFFFF;
+}
+
+
+#langMenu li:hover {
+    color: #E1B168;
+}
+
+/* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+.section1 {
+    background-color: #292E36;
+}
+
+.introduction-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.introduction-section img {
+    width: 570px;
+    height: 740px;
+}
+
+.intro-div h1 {
+    font-weight: 400;
+    font-size: 100px;
+    line-height: 110px;
+    max-width: 550px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+}
+
+.intro-div p {
+    color: #FFFFFF;
+    letter-spacing: 0.2px;
+    max-width: 700px;
+    margin-block: 35px;
+}
+
+.intro-div button {
+    padding: 20px 57px;
+    border: 2px solid #E1B168;
+    color: #E1B168;
+    background-color: inherit;
+}
+
+.intro-div button:hover {
+    color: #292E36;
+    background-color: #E1B168;
+    transition: 0.5s;
+}
+
+/* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+.section2 {
+    background-color: #FFF8F5;
+}
+
+.location-section {
+    padding-block: 100px 60px;
+    display: flex;
+    gap: 70px;
+    align-items: center;
+}
+
+.location {
+    display: flex;
+    gap: 20px;
+}
+
+.location h3 {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 39px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+}
+
+.location img {
+    width: 80px;
+    height: 80px;
+}
+
+.location p {
+    max-width: 550px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #555555;
+}
+
+/* MEDIA FOR 1200PX//////////////////////////////////////////////////////////////////////// */
+@media (max-width: 1200px) {
+    .header-main {
+        padding-block: 40px;
+    }
+
+    .header-logo img {
+        width: 340px;
+        height: 140px;
+    }
+
+    .call-btn {
+        padding: 20px 35px;
+    }
+
+    .reservation-btn {
+        padding: 20px 60px;
+    }
+
+    /* ///////////////////////////////////////////// */
+    .menu {
+        gap: 30px;
+    }
+
+    .menu a {
+        font-size: 18px;
+    }
+
+    .media {
+        gap: 15px;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+    .introduction-section img {
+        width: 480px;
+        height: 700px;
+    }
+
+    .intro-div h1 {
+        font-weight: 400;
+        font-size: 90px;
+        line-height: 90px;
+        max-width: 500px;
+    }
+
+    .intro-div p {
+        max-width: 600px;
+        margin-block: 30px;
+    }
+
+    .intro-div button {
+        padding: 20px 45px;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES END////////////////////// */
+
+    /* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+    .location-section {
+        padding-block: 50px 50px;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .location {
+        align-items: center;
+        gap: 10px;
+    }
+
+    .location img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .location h3 {
+        font-size: 25px;
+        line-height: 25px;
+    }
+
+    .location p {
+        max-width: 500px;
+    }
+
+    /* ////////////////////////LOCATION SECTION STYLES END/////////////////////////*/
+}
+
+/* MEDIA FOR 992PX/////////////////////////////////////////////////////////////////////////////// */
+@media(max-width:992px) {
+
+    /* HEADER STYLES  */
+    .header-main {
+        padding-block: 30px;
+    }
+
+    .header-logo img {
+        width: 250px;
+        height: 100px;
+    }
+
+    .call-btn {
+        padding: 10px 10px;
+    }
+
+    .reservation-btn {
+        padding: 10px 30px;
+    }
+
+    /* ///////////////////////////////////////////////////////////////////////////////////////// */
+    .header-menu {
+        padding-block: 10px;
+    }
+
+    /* ///////////////////////////////////////////// */
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    /* //////////////////////////// */
+    .media {
+        gap: 10px;
+    }
+
+    .language-button {
+        font-size: 16px;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+    .introduction-section img {
+        width: 370px;
+        height: 550px;
+    }
+
+    .intro-div h1 {
+        font-size: 40px;
+        line-height: 50px;
+        max-width: auto;
+    }
+
+    .intro-div p {
+        font-size: 18px;
+        line-height: 25px;
+        max-width: auto;
+        margin-block: 20px;
+    }
+
+    .intro-div button {
+        padding: 10px 30px;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES END////////////////////// */
+
+    /* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+    .location-section {
+        padding-block: 30px;
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .location {
+        gap: 10px;
+    }
+
+    .location h3 {
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+
+    .location img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .location p {
+        max-width: 250px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    /* ////////////////////////LOCATION SECTION STYLES END/////////////////////////*/
+}
+
+/* MEDIA FOR 768PX/////////////////////////////////////////////////////////////////////////////// */
+@media (max-width: 768px) {
+
+    /* HEADER STYLES  */
+    .header-main {
+        flex-direction: column;
+        gap: 20px;
+        padding-block: 30px;
+    }
+
+    .header-logo img {
+        width: 280px;
+        height: 120px;
+    }
+
+    .call-btn {
+        padding: 10px 30px;
+    }
+
+    .reservation-btn {
+        padding: 10px 60px;
+    }
+
+    /* ///////////////////////////////////////////////////////////////////////////////////////// */
+    .menu-btn {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 400px;
+        left: 50px;
+        width: 150px;
+        background: #292E36;
+        opacity: 90%;
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+        padding: 15px;
+        border: 1px solid #FFFFFF;
+        border-radius: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    /* //////////////////////////// */
+
+    .hidden {
+        display: none;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+    .introduction-section {
+        flex-direction: column;
+        padding-top: 40px;
+        text-align: center;
+    }
+
+    .introduction-section img {
+        margin-top: 20px;
+        width: 350px;
+        height: 440px;
+    }
+
+    .intro-div h1 {
+        font-size: 40px;
+        line-height: 40px;
+        max-width: auto;
+        margin-inline: auto;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES END////////////////////// */
+
+    /* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+    .location-section {
+        padding-block: 30px;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+    }
+
+    /* ////////////////////////LOCATION SECTION STYLES END/////////////////////////*/
+}
+
+/* MEDIA FOR 576PX/////////////////////////////////////////////////////////////////////////////// */
+@media (max-width: 576px) {
+
+    /* HEADER STYLES  */
+    .header-main {
+        flex-direction: column;
+        gap: 20px;
+        padding-block: 30px;
+    }
+
+    .header-logo img {
+        width: 280px;
+        height: 120px;
+    }
+
+    .call-btn {
+        font-size: 16px;
+        padding: 10px 30px;
+    }
+
+    .reservation-btn {
+        font-size: 16px;
+        padding: 10px 60px;
+    }
+
+    /* ///////////////////////////////////////////////////////////////////////////////////////// */
+    .menu-btn {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 400px;
+        left: 50px;
+        width: 150px;
+        background: #292E36;
+        opacity: 90%;
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+        padding: 15px;
+        border: 1px solid #FFFFFF;
+        border-radius: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    /* //////////////////////////// */
+
+    .hidden {
+        display: none;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+    .introduction-section {
+        flex-direction: column;
+        padding-top: 40px;
+        text-align: center;
+    }
+
+    .introduction-section img {
+        margin-top: 20px;
+        width: 320px;
+        height: 400px;
+    }
+
+    .intro-div h1 {
+        font-size: 30px;
+        line-height: 30px;
+        max-width: auto;
+        margin-inline: auto;
+    }
+
+    .intro-div button {
+        font-size: 16px;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES END////////////////////// */
+
+    /* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+    .location-section {
+        padding-block: 30px;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+    }
+
+    /* ////////////////////////LOCATION SECTION STYLES END/////////////////////////*/
+}
+
+/* MEDIA FOR 375PX/////////////////////////////////////////////////////////////////////////////// */
+@media (max-width: 378px) {
+
+    /* HEADER STYLES  */
+    .header-main {
+        flex-direction: column;
+        gap: 10px;
+        padding-block: 20px;
+    }
+
+    .header-logo img {
+        width: 200px;
+        height: 100px;
+    }
+
+    .call-btn {
+        font-size: 16px;
+        padding: 5px 15px;
+    }
+
+    .reservation-btn {
+        font-size: 16px;
+        padding: 5px 40px;
+    }
+
+    .menu-btn {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 320px;
+        left: 50px;
+        width: 100px;
+        background: #292E36;
+        opacity: 90%;
+        flex-direction: column;
+        align-items: start;
+        gap: 5px;
+        padding: 5px;
+        border: 1px solid #FFFFFF;
+        border-radius: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    /* //////////////////INTRODUCTION SECTION STYLES START///////////////////////// */
+    .introduction-section {
+        flex-direction: column;
+        padding-top: 30px;
+        text-align: center;
+    }
+
+    .introduction-section img {
+        margin-top: 20px;
+        width: 280px;
+        height: 400px;
+    }
+
+    .intro-div h1 {
+        font-size: 30px;
+        line-height: 30px;
+        max-width: auto;
+        margin-inline: auto;
+    }
+
+    .intro-div button {
+        padding: 5px 15px;
+        font-size: 16px;
+    }
+
+    /* //////////////////////LOCATION SECTION STYLES START//////////////////// */
+    .location-section {
+        padding-block: 30px;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+    }
+}

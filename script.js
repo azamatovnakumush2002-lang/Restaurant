@@ -1,38 +1,38 @@
-// SWIPER JS CODES START //
-const swiperEl = document.querySelector(".mySwiper");
-Object.assign(swiperEl, {
+// TESTIMONIAL SWIPER
+var swiper = new Swiper(".testimonials-swiper", {
     slidesPerView: 2,
-    spaceBetween: 30,
+    slidesPerGroup: 3,
+    spaceBetween: 20,
     loop: true,
-
-    pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-    },
-    autoplay: {
-        delay: 2000,
-    },
     breakpoints: {
-        380: {
+        378: {
             slidesPerView: 1,
-            spaceBetween: 30,
+            spaceBetween: 35,
         },
-
+        576: {
+            slidesPerView: 1,
+            spaceBetween: 10,
+        },
         768: {
             slidesPerView: 1,
-            spaceBetween: 20,
+            spaceBetween: 10,
         },
-
+        992: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+        },
+        1200: {
+            slidesPerView: 2,
+            spaceBetween: 10,
+        },
         1400: {
             slidesPerView: 2,
-            spaceBetween: 30,
+            spaceBetween: 20,
         },
     },
 });
-swiperEl.initialize();
-// SWIPER JS CODES END //
 
-//language changer start //
+// LANGUAGE BUTTON
 function changeLanguage(lang) {
     document.querySelectorAll("[data-i18n]").forEach((element) => {
         const keys = element.dataset.i18n.split(".");
@@ -43,7 +43,6 @@ function changeLanguage(lang) {
         element.textContent = value;
     });
 }
-
 const langBtn = document.querySelector("#langBtn");
 const langMenu = document.querySelector("#langMenu");
 langBtn.addEventListener("click", () => {
@@ -59,6 +58,7 @@ document.querySelectorAll("#langMenu li").forEach((item) => {
     });
 });
 
+// MENU BUTTON FOR RESPONSIVE
 const menuBtn = document.querySelector(".menu-btn");
 const menu = document.querySelector(".menu");
 
@@ -71,6 +71,8 @@ menuBtn.addEventListener("click", () => {
         menuBtn.innerHTML = "☰";
     }
 });
+
+// LANGUAGE
 const translations = {
     en: {
         header: {

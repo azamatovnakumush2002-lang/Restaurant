@@ -1,0 +1,682 @@
+/* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+.section3 {
+    background-color: #FFF8F5;
+}
+
+.story-section {
+    display: flex;
+    gap: 45px;
+    padding-block: 84px 125px;
+}
+
+h2 {
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 56px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+
+}
+
+.stories p {
+    color: #555555;
+    max-width: 480px;
+}
+
+.story-div {
+    display: flex;
+    gap: 50px;
+    margin-block: 20px;
+}
+
+.story p {
+    color: #555555;
+    max-width: 240px;
+}
+
+.josefine-div p {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+/* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+.menu-section {
+    margin-block: 70px;
+    display: flex;
+    gap: 30px;
+}
+
+.second-menu-div {
+    width: 100%;
+}
+
+.menu-span {
+    letter-spacing: 3px;
+    padding-block: 5px;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+}
+
+.menu-p {
+    max-width: 470px;
+    color: #555555;
+    margin-bottom: 45px;
+}
+
+.seeAllDishes {
+    position: relative;
+    top: 50px;
+}
+
+.menu-cards h3 {
+    font-weight: 400px;
+    font-size: 30px;
+    line-height: 42px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+}
+
+.menu-cards p {
+    color: #555555;
+    max-width: 380px;
+}
+
+.menu-cards {
+    display: flex;
+    margin-block: 50px;
+    justify-content: space-between;
+
+}
+
+.food-types {
+    margin-top: 35px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+}
+
+.card div {
+    margin-left: 20px;
+}
+
+/* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+.section5 {
+    background-color: #292E36;
+}
+
+.testimonial {
+    padding-block: 70px;
+}
+
+.testimonial-span {
+    letter-spacing: 3px;
+    padding-block: 5px;
+    color: #FFFFFF;
+    border-top: 1px solid #E1B168;
+    border-bottom: 1px solid #E1B168;
+}
+
+.testimonial-title {
+    color: #FFFFFF;
+    margin-block: 12px;
+}
+
+.testimonial-p {
+    color: #FFFFFF;
+}
+
+.testimonials-swiper {
+    margin-top: 80px;
+}
+
+.commentor-data {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #797E89;
+}
+
+.commentor-name {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 42px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+}
+
+.commentor-city {
+    color: #E1B168;
+}
+
+.commentor-comment {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 38px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+    margin-top: 30px;
+}
+
+.swiper-slide {
+    height: auto;
+    background: #3a4048;
+    border-radius: 10px;
+    padding: 20px 40px;
+}
+
+/* MEDIA FOR 1200PX///////////////////////////////// */
+@media (max-width: 1200px) {
+
+    /* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+    .story-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        padding-block: 20px;
+    }
+
+    h2 {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    .stories p {
+        max-width: 700px;
+    }
+
+    .story-div {
+        justify-content: space-between;
+        gap: 0;
+    }
+
+    .story p {
+        max-width: 340px;
+    }
+
+    /* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+    .menu-section {
+        margin-block: 40px;
+        gap: 10px;
+    }
+
+    .menu-p {
+        max-width: 400px;
+        margin-bottom: 25px;
+    }
+
+    .seeAllDishes {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 10px 20px;
+        top: 20px;
+    }
+
+    .menu-cards h3 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .menu-cards p {
+        max-width: 380px;
+    }
+
+    .menu-cards {
+        margin-block: 20px;
+    }
+
+    .food-types {
+        margin-top: 15px;
+    }
+
+    /* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+    .testimonial {
+        padding-block: 30px;
+    }
+
+    .testimonials-swiper {
+        margin-top: 30px;
+    }
+
+    .commentor-data {
+        gap: 20px;
+        padding-bottom: 10px;
+    }
+
+    .commentor-comment {
+        line-height: 28px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    /* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+    .stories p {
+        max-width: 650px;
+    }
+
+    .story-section img {
+        width: 600px;
+        height: 400px;
+    }
+
+    .josefine-div img {
+        width: 300px;
+        height: 100px;
+    }
+
+    /* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+    .menu-section {
+        margin-block: 30px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .first-menu-div {
+        width: 100%;
+    }
+
+    .first-menu-div img {
+        width: 300px;
+        margin-left: 130px;
+    }
+
+    .second-menu-div {
+        width: 100%;
+    }
+
+    .menu-p {
+        max-width: 650px;
+        margin-inline: auto;
+        margin-bottom: 20px;
+    }
+
+    .seeAllDishes {
+        top: 40px;
+        left: -220px;
+    }
+
+    .menu-cards h3 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .menu-cards p {
+        max-width: 380px;
+    }
+
+    .menu-cards {
+        text-align: left;
+        margin-block: 10px;
+    }
+
+    .food-types {
+        margin-top: 25px;
+    }
+
+    .card div {
+        margin-left: 20px;
+    }
+
+    /* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+    .testimonial {
+        padding-block: 30px;
+    }
+
+    .testimonials-swiper {
+        margin-top: 20px;
+    }
+
+    .commentor-data {
+        gap: 20px;
+        padding-bottom: 10px;
+    }
+
+    .commentor-comment {
+        line-height: 28px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+    .stories p {
+        font-size: 18px;
+        line-height: 24px;
+        max-width: 550px;
+        margin-inline: auto;
+    }
+
+    .story-section img {
+        width: 400px;
+        height: 300px;
+    }
+
+    .story h2 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .story p {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .josefine-div img {
+        width: 200px;
+        height: 50px;
+    }
+
+    /* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+    .menu-section {
+        margin-block: 30px;
+        flex-direction: column;
+        align-items: left;
+        text-align: left;
+        gap: 20px;
+    }
+
+    .menu-p {
+        font-size: 18px;
+        line-height: 22px;
+        max-width: 500px;
+        margin-bottom: 20px;
+        margin-left: 0;
+    }
+
+    .seeAllDishes {
+        top: 40px;
+        margin-left: -80px;
+    }
+
+    .first-menu-div img {
+        width: 300px;
+        height: 350px;
+        margin-left: 0;
+    }
+
+    .food-types {
+        font-size: 24px;
+    }
+
+    .menu-cards h3 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .menu-cards p {
+        font-size: 16px;
+        line-height: 22px;
+        max-width: 350px;
+    }
+
+    .card div {
+        margin-left: 10px;
+    }
+
+    .card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+    .commentor-data {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .commentor-data img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .commentor-comment {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+    .stories h2 {
+        font-size: 20px;
+        line-height: 22px;
+    }
+
+    .stories p {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: auto;
+    }
+
+    .story-section img {
+        width: 320px;
+        height: 250px;
+    }
+
+    .story h2 {
+        font-size: 20px;
+        line-height: 22px;
+    }
+
+    .story p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .josefine-div img {
+        width: 150px;
+        height: 50px;
+    }
+
+    /* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+    .first-menu-div h2 {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+    .menu-p {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: auto;
+        margin-bottom: 10px;
+    }
+
+    .first-menu-div img {
+        width: 250px;
+        height: 300px;
+        margin-left: 0;
+    }
+
+    .seeAllDishes {
+        position: none;
+        top: none;
+        left: -170px;
+    }
+
+    .food-types {
+        font-size: 24px;
+    }
+
+    .menu-cards h3 {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .menu-cards p {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: 350px;
+    }
+
+    .card div {
+        margin-left: 10px;
+    }
+
+    .card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+    .testimonial-title {
+        font-size: 24px;
+        line-height: 20px;
+    }
+
+    .testimonial-p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .commentor-data {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .commentor-data img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .commentor-comment {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .commentor-name {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .swiper-slide {
+        height: auto;
+        background: #3a4048;
+        border-radius: 10px;
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 378px) {
+
+    /* /////////////////////////STORY SECTION STYLES START///////////////////////// */
+    .story-section img {
+        width: 250px;
+        height: 200px;
+    }
+
+    .story-div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .josefine-div img {
+        width: 130px;
+        height: 40px;
+    }
+
+    /* /////////////////////////////MENU SECTION STYLES START/////////////////////// */
+    .first-menu-div img {
+        width: 200px;
+        height: 250px;
+        margin-left: 0;
+    }
+
+    .seeAllDishes {
+        position: none;
+        top: none;
+        left: -120px;
+    }
+
+    .menu-cards {
+        flex-direction: column;
+    }
+
+    .menu-cards h3 {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .menu-cards p {
+        max-width: auto;
+    }
+
+    .card img {
+        width: 50px;
+        height: 50px;
+    }
+
+    /* ///////////////////TESTIMONIAL SECTION STYLES START//////////////////////// */
+    .testimonial-title {
+        font-size: 20px;
+        line-height: 18px;
+    }
+
+    .testimonial-p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .commentor-data {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .commentor-data img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .commentor-comment {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    /* //////////////// */
+    .testimonials-swiper {
+        margin-top: 10px;
+    }
+
+    .commentor-data {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        padding-bottom: 5px;
+    }
+
+    .commentor-data img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .commentor-name {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .commentor-city {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .commentor-comment {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    .swiper-slide {
+        height: auto;
+        padding: 10px 10px;
+    }
+}

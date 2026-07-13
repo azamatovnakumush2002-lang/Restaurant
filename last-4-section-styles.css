@@ -1,0 +1,598 @@
+/* ////////////////////SERVICES SECTION STYLES START//////////////////// */
+.section9 {
+    background-color: #292E36;
+    padding-block: 80px;
+}
+
+.services-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.services-section p {
+    color: #FFFFFF;
+    max-width: 418px;
+}
+
+.services-cards {
+    display: flex;
+    gap: 30px;
+}
+
+.services-card {
+    width: 254px;
+    height: 235px;
+    border: 20px solid #323841;
+    padding-top: 45px;
+    text-align: center;
+}
+
+.services-card h5 {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 35px;
+    color: #FFFFFF;
+    font-family: "Cormorant Infant", serif;
+}
+
+/* ////////////////////SERVICES SECTION STYLES END//////////////////// */
+
+/* ////////////////////NEWS SECTION STYLES START//////////////////// */
+.section10 {
+    margin-block: 70px;
+}
+
+.section10-title {
+    align-items: center;
+    text-align: center;
+}
+
+.section10-title p {
+    max-width: 450px;
+}
+
+.section10-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.section-card-image-container {
+    width: 100%;
+    height: auto;
+}
+
+.section-card-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.box {
+    padding: 40px;
+    border: 1px solid #AAAAAA;
+    margin-top: -10px;
+}
+
+.box h4 {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 39px;
+    color: #292E36;
+    font-family: "Cormorant Infant", serif;
+    margin-block: 20px;
+}
+
+.section10-box {
+    display: flex;
+    gap: 30px;
+}
+
+.section10-box span {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 3px;
+    color: #292E36;
+    font-family: "Josefin Sans", sans-serif;
+    padding-block: 4px;
+    border-bottom: 1px solid #E1B168;
+    border-top: 1px solid #E1B168;
+}
+
+/* ////////////////////NEWS SECTION STYLES END//////////////////// */
+
+/* ////////////////////RESERVATION SECTION STYLES START////////////////////////// */
+.section11 {
+    width: 100%;
+    height: 850px;
+    background-image: url('./images/restaurant.png');
+    background-repeat: no-repeat;
+    margin-inline: auto;
+    background-size: cover;
+    background-position: center;
+}
+
+.section11-main-div {
+    background-color: #292E36F2;
+    opacity: 95%;
+    margin-inline: auto;
+    text-align: center;
+    padding: 140px;
+    position: relative;
+    top: 140px;
+    width: 920px;
+}
+
+input {
+    padding-block: 18px;
+    padding-left: 25px;
+    background-color: inherit;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+    outline: none;
+}
+
+.inputs {
+    width: 100%;
+}
+
+.first-line-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.first-line-inputs input {
+    min-width: 50%;
+}
+
+
+.second-line-inputs {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap: 23px;
+}
+
+/* .second-line-inputs input {} */
+
+.section11-main-div button {
+    padding: 15px 50px;
+    background-color: #FFFFFF;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    color: #000000;
+    font-family: "Josefin Sans", sans-serif;
+    margin-top: 20px;
+}
+
+.section11-main-div button:hover {
+    color: #FFFFFF;
+    background-color: #292E36;
+    border: 1px solid #FFFFFF;
+}
+
+/* ////////////////////RESERVATION SECTION STYLES END////////////////////////// */
+
+/* ////////////////////FOOTER SECTION STYLES START////////////////////// */
+footer {
+    background-color: #292E36;
+    padding-block: 80px;
+
+}
+
+.footer-logo {
+    align-items: center;
+    text-align: center;
+    margin-inline: auto;
+}
+
+.footer-logo p {
+    color: #FFFFFF;
+    max-width: 700px;
+    margin-inline: auto;
+    margin-block: 20px 25px;
+    letter-spacing: 0.2px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-contact p {
+    margin-top: 33px;
+}
+
+.footer-contact a {
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 30px;
+    margin-top: 10px;
+    display: block;
+    font-family: "Josefin Sans", sans-serif;
+    color: #E1B168;
+}
+
+.footer-input input {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    width: 440px;
+    padding-block: 18px;
+    border: 1px solid #858585;
+    font-family: "Josefin Sans", sans-serif;
+
+}
+
+.footer-input button {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    padding: 18px 50px;
+    font-family: "Josefin Sans", sans-serif;
+    margin-left: -10px;
+}
+
+.footer-input button:hover {
+    background-color: #292E36;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+}
+
+.workingHours {
+    text-align: right;
+}
+
+ul {
+    margin-top: 33px;
+}
+
+li {
+    color: #FFFFFF;
+    font-family: "Josefin Sans", sans-serif;
+    margin-bottom: 10px;
+}
+
+li span {
+    color: #E1B168;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+footer nav {
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+@media(max-width:1200px) {
+    .section9 {
+        padding-block: 40px;
+    }
+
+    .services-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .services-section p {
+        max-width: 750px;
+    }
+
+    .services-card {
+        width: 230px;
+        height: 200px;
+        padding-top: 20px;
+    }
+
+
+    /* ////////////////////NEWS SECTION STYLES START//////////////////// */
+    .section10 {
+        margin-block: 40px;
+    }
+
+    .section10-title p {
+        max-width: 650px;
+    }
+
+    .box {
+        padding: 20px;
+        margin-top: -5px;
+    }
+
+    .box h4 {
+        font-size: 24px;
+        line-height: 30px;
+        margin-block: 10px;
+    }
+
+    .section10-box span {
+        font-size: 15px;
+        line-height: 18px;
+        letter-spacing: 1px;
+        padding-block: 2px;
+    }
+
+    /* ////////////////////NEWS SECTION STYLES END//////////////////// */
+
+    /* ////////////////////RESERVATION SECTION STYLES START////////////////////////// */
+    .section11 {
+        height: 800px;
+    }
+
+    .section11-main-div button {
+        padding: 10px 40px;
+    }
+
+    /* ////////////////////FOOTER SECTION STYLES START////////////////////// */
+    footer {
+        padding-block: 40px;
+    }
+
+    .footer-contact p {
+        font-size: 16px;
+        line-height: 20px;
+        margin-top: 20px;
+    }
+
+    .footer-contact a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .footer-input input {
+        font-size: 16px;
+        line-height: 20px;
+        width: 300px;
+        padding-block: 15px;
+
+    }
+
+    .footer-input button {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 15px 40px;
+        margin-left: -10px;
+    }
+
+    ul {
+        margin-top: 20px;
+    }
+}
+
+@media(max-width:992px) {
+
+    /* ////////////////////RESERVATION SECTION STYLES START////////////////////////// */
+    .section11 {
+        height: 600px;
+    }
+
+    .section11-main-div {
+        padding: 70px;
+        top: 100px;
+        width: 100%;
+    }
+
+    input {
+        padding-block: 15px;
+        padding-left: 10px;
+    }
+
+    .first-line-inputs {
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .second-line-inputs {
+        gap: 15px;
+    }
+
+    .second-line-inputs input {
+        min-width: 33%;
+    }
+
+    .section11-main-div button {
+        padding: 10px 40px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    /* ////////////////////FOOTER SECTION STYLES START////////////////////// */
+    footer {
+        padding-block: 40px;
+    }
+
+    .footer-logo img {
+        width: 300px;
+        height: 120px;
+    }
+
+    .footer-logo p {
+        max-width: 400px;
+        margin-block: 20px;
+    }
+
+    .footer-contact p {
+        margin-top: 20px;
+    }
+
+    .footer-contact a {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .footer-input input {
+        font-size: 12px;
+        line-height: 18px;
+        width: 200px;
+        padding-block: 10px;
+    }
+
+    .footer-input button {
+        font-size: 12px;
+        line-height: 18px;
+        padding: 9px 20px;
+    }
+
+    ul {
+        margin-top: 20px;
+    }
+}
+
+@media(max-width:768px) {
+    .section9 {
+        padding-block: 20px;
+    }
+
+    .services-cards {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .services-card {
+        width: 100%;
+        height: 200px;
+        padding-top: 20px;
+    }
+
+    /* ////////////////////NEWS SECTION STYLES START//////////////////// */
+    .section10 {
+        margin-block: 20px;
+    }
+
+    .menu-title {
+        font-size: 22px;
+        line-height: 25px;
+    }
+
+    .section10-title p {
+        max-width: auto;
+    }
+
+    .section10-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+    }
+
+    .box {
+        padding: 10px;
+        margin-top: -5px;
+    }
+
+    .box h4 {
+        font-size: 20px;
+        line-height: 20px;
+        margin-block: 10px;
+    }
+
+    .box p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .section10-box {
+        gap: 10px;
+    }
+
+    .section10-box span {
+        font-size: 10px;
+        line-height: 16px;
+        letter-spacing: 1px;
+        padding-block: 1px;
+    }
+
+    /* ////////////////////RESERVATION SECTION STYLES START////////////////////////// */
+    .section11 {
+        height: 450px;
+    }
+
+    .section11-main-div {
+        padding: 30px;
+        top: 0;
+    }
+
+    input {
+        padding-block: 10px;
+        padding-left: 10px;
+    }
+
+    .first-line-inputs {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .second-line-inputs {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* ////////////////////FOOTER SECTION STYLES START////////////////////// */
+    footer {
+        padding-block: 20px;
+    }
+
+    .footer-logo img {
+        width: 230px;
+        height: 100px;
+    }
+
+    .footer-logo p {
+        font-size: 14px;
+        line-height: 20px;
+        max-width: auto;
+        margin-block: 10px;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-contact p {
+        font-size: 14px;
+        line-height: 16px;
+        margin-top: 20px;
+    }
+
+    .footer-contact a {
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    .footer-input input {
+        font-size: 12px;
+        line-height: 18px;
+        width: 180px;
+        padding-block: 10px;
+        margin-block: 10px;
+    }
+
+    .footer-input button {
+        font-size: 12px;
+        line-height: 18px;
+        padding: 9px 10px;
+    }
+
+    .workingHours {
+        text-align: center;
+    }
+}
+
+@media(max-width:576px) {}
+
+@media(max-width:378px) {}

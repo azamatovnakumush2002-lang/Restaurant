@@ -4,8 +4,10 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="style.css" />
-        <link rel="stylesheet" href="style768.css" />
-        <link rel="stylesheet" href="style380.css" />
+        <link rel="stylesheet" href="first-3-section-styles.css" />
+        <link rel="stylesheet" href="second-3-section-styles.css" />
+        <link rel="stylesheet" href="third-3-section-styles.css" />
+        <link rel="stylesheet" href="last-4-section-styles.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -16,7 +18,10 @@
             href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
             rel="stylesheet"
         />
-        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+        />
         <title>Restaurant</title>
     </head>
     <body>
@@ -207,7 +212,6 @@
                             See all dishes
                         </button>
                     </div>
-                    <!-- //////////////////////////// -->
                     <div class="second-menu-div">
                         <h2 class="food-types" data-i18n="section4.starters">
                             Starters
@@ -439,9 +443,10 @@
                         </p>
                     </div>
 
-                    <swiper-container class="mySwiper" init="false">
-                        <swiper-slide>
-                            <div class="comment-card">
+                    <!-- SWIPER SECTION -->
+                    <div class="swiper mySwiper testimonials-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide comment-card">
                                 <div class="commentor-data">
                                     <img
                                         src="./images/commentor1.png"
@@ -461,10 +466,7 @@
                                     The best chicken & burgers those are yummy.
                                 </p>
                             </div>
-                        </swiper-slide>
-
-                        <swiper-slide>
-                            <div class="comment-card">
+                            <div class="swiper-slide comment-card">
                                 <div class="commentor-data">
                                     <img
                                         src="./images/commentor3.png"
@@ -487,10 +489,7 @@
                                     league of its own.
                                 </p>
                             </div>
-                        </swiper-slide>
-
-                        <swiper-slide>
-                            <div class="comment-card">
+                            <div class="swiper-slide comment-card">
                                 <div class="commentor-data">
                                     <img
                                         src="./images/commentor2.png"
@@ -509,11 +508,30 @@
                                     those are yummy.
                                 </p>
                             </div>
-                        </swiper-slide>
-                    </swiper-container>
+                            <div class="swiper-slide comment-card">
+                                <div class="commentor-data">
+                                    <img
+                                        src="./images/commentor2.png"
+                                        alt="commentor"
+                                    />
+                                    <div>
+                                        <h4 class="commentor-name">Martin</h4>
+                                        <p class="commentor-city">San Diego</p>
+                                    </div>
+                                </div>
+
+                                <p class="commentor-comment">
+                                    Perfectly known for its fabulous taste and
+                                    food. Anywhere your hunger is satisfied.
+                                    They give best fried chicken and burgers
+                                    those are yummy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </section>
-            <!-- TESTIMONIAL SECTION END -->
+            <!-- TESTIMONIAL SECTION END-->
 
             <!-- BACKGROUND IMG SECTION START -->
             <section class="section6"></section>
@@ -584,7 +602,9 @@
 
                 <div class="popular-dishes-cards">
                     <div class="popular-dishes-card">
-                        <img src="./images/rasm.png" alt="dishes" />
+                        <div class="popular-dishes-image-container">
+                            <img src="./images/rasm.png" alt="dishes" />
+                        </div>
                         <div class="food-data">
                             <h3 data-i18n="section8.chickenFood">
                                 Chicken Manjoori
@@ -598,7 +618,9 @@
                     </div>
 
                     <div class="popular-dishes-card">
-                        <img src="./images/rasm2.png" alt="dishes" />
+                        <div class="popular-dishes-image-container">
+                            <img src="./images/rasm2.png" alt="dishes" />
+                        </div>
                         <div class="food-data">
                             <h3 data-i18n="section8.hotdog">Hotdog</h3>
                             <h3>$10</h3>
@@ -610,7 +632,9 @@
                     </div>
 
                     <div class="popular-dishes-card">
-                        <img src="./images/rasm3.png" alt="dishes" />
+                        <div class="popular-dishes-image-container">
+                            <img src="./images/rasm3.png" alt="dishes" />
+                        </div>
                         <div class="food-data">
                             <h3 data-i18n="section8.salmon">Fresh Salmon</h3>
                             <h3>$5</h3>
@@ -622,7 +646,9 @@
                     </div>
 
                     <div class="popular-dishes-card">
-                        <img src="./images/rasm4.png" alt="dishes" />
+                        <div class="popular-dishes-image-container">
+                            <img src="./images/rasm4.png" alt="dishes" />
+                        </div>
                         <div class="food-data">
                             <h3 data-i18n="section8.burger">Veg Burger</h3>
                             <h3>$10</h3>
@@ -704,7 +730,9 @@
                 </div>
                 <div class="section10-cards">
                     <div class="section10-card">
-                        <img src="./images/rasmmm.png" alt="image" />
+                        <div class="section-card-image-container">
+                            <img src="./images/rasmmm.png" alt="image" />
+                        </div>
                         <div class="box">
                             <div class="section10-box">
                                 <span data-i18n="section10.delicious"
@@ -731,7 +759,9 @@
                     </div>
 
                     <div class="section10-card">
-                        <img src="./images/rasmm.png" alt="image" />
+                        <div class="section-card-image-container">
+                            <img src="./images/rasmm.png" alt="image" />
+                        </div>
                         <div class="box">
                             <div class="section10-box">
                                 <span data-i18n="section10.cooking"
@@ -869,6 +899,7 @@
             </div>
         </footer>
         <!-- FOOTER END -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
         <script src="script.js"></script>
     </body>
 </html>
